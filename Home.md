@@ -1,1 +1,1 @@
-Welcome to the SupportBot wiki!
+SupportBot, Documentation Coming Soon.
