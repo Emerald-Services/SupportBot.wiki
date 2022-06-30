@@ -1,4 +1,4 @@
-## Dependencies
+### Dependencies
 
 | SupportBot | Node.JS | Discord.JS |  Supported |
 |------------|---------|------------|------------|
@@ -8,7 +8,7 @@
 |    4.x     |   11.x  |    13.x.   | ❌ No
 |Anything Older|   10.x  |    13.x.   | ❌ No
 
-## Setting up Node.JS
+### Setting up Node.JS
 
 **MacOS / Windows Installation**
 [Download here](https://nodejs.org/en/)!
