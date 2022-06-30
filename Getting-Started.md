@@ -1,7 +1,6 @@
 ### Getting Started
 Lets just run through a couple of requirements before we begin, This page will be written assuming SupportBot is hosted locally.
-* Install NodeJS (LTS Recommended)
-* Download SupportBot from [MC-Market](https://www.mc-market.org/resources/8940/) or [Revenact](https://revenact.io/resources/supportbot-1-support-system-for-discord.27/)
+* Install NodeJS v16
 
 ### Creating an Application
 Ok so once you have downloaded the resource, Quickly open up that thing called a tab in your browser and go to the following URL to [Create an Application](https://discordapp.com/developers/applications/). On that page, you need to sign in with your discord account and then create an application and then head into your application and on the sidebar click on Bot and Add Bot which will make your application a bot. Now once you have done that you can get your bot's token. Copy the token and keep it somewhere safe. Never share your token even if it's someone who trust so much, Never share your token! Thats how we create an application/bot.
