@@ -1,4 +1,4 @@
-### Dependencies
+### Supported Versions
 
 | SupportBot | Node.JS | Discord.JS |  Supported |
 |------------|---------|------------|------------|
