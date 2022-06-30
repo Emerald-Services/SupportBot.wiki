@@ -53,9 +53,7 @@ Output
 Now let's continue install the modules. You're doing great so far!
 
 ```
-npm install js-yaml
-
-npm install google-translate-api
+npm install js-yaml && npm install google-translate-api
 
 ```
 
