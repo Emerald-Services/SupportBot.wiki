@@ -14,5 +14,5 @@ Now we've setup the application through discord, we can go ahead and invite it t
 1. Continuing from where left off, Navigate to the **OAuth2** Tab located on the sidebar
 2. Then you should see a drop-down appear, Click on **URL-Generator**
 3. For scopes you need to check the following `BOT` and `APPLICATION.COMMANDS`
-4. Scroll down and select the `ADMINISTRATOR` permission. The bot will not working with this permission.
+4. Scroll down and select the `Administrator` permission. The bot will not working with this permission.
 5. Below you will now see an invite link, Copy it and invite your bot!
