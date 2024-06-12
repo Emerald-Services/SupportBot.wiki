@@ -1,3 +1,10 @@
+# SupportBot Configuration
+
+First thing you'll need to do is configure the bot to match with your Discord server.
+
+
+### SupportBot.yml - Main Configuration File
+```yaml
 #      ___                            _    ___        _
 #    / __> _ _  ___  ___  ___  _ _ _| |_ | . > ___ _| |_
 #     \__ \| | || . \| . \/ . \| '_> | |  | . \/ . \ | |
@@ -214,3 +221,4 @@ SelectMenus:
 
 Translate:
   Log: "🚨┃logs"
+```
