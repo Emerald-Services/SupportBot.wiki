@@ -47,7 +47,7 @@ You must have downloaded SupportBot and put it in a location on your system. Now
 npm install discord.js --save
 
 Output
- - v13.X.X
+ - v14.X.X
 ```
 
 ## Installing Additional Modules
