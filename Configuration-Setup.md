@@ -500,9 +500,11 @@ TicketPanel_Image: true
 
 PanelMessage: "Click on the button to file a `Ticket` and our team will try their best to assist you in the best way we can!"
 PanelThumbnail: "https://i.imgur.com/ieeZejl.png"
-PanelImage: "https://i.imgur.com/dejQvkg.png"```
+PanelImage: "https://i.imgur.com/dejQvkg.png"
+```
 
 ### SupportBot-AI.yml
+
 ```yaml
 # -------------------------
 #   SupportBot AI
