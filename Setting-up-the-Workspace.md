@@ -21,7 +21,7 @@
 3. Once Node.JS has been installed we need to make sure you're on version 16. You can check your version by running ``node -v``
 ```
 Output
- - v16.X.X
+ - v20.X.X
 ```
 
 4. Now thats done we need to install the package manager. `sudo apt install npm`
