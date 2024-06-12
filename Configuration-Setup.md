@@ -503,7 +503,7 @@ PanelThumbnail: "https://i.imgur.com/ieeZejl.png"
 PanelImage: "https://i.imgur.com/dejQvkg.png"```
 
 ### SupportBot-AI.yml
-```
+```yaml
 # -------------------------
 #   SupportBot AI
 #
@@ -543,4 +543,5 @@ Messages:
   MessageTooLong: "The response was too long, so I've posted it here: {pastebin}"
   ErrorResponse: "I didn't receive a proper response from OpenAI. Please try again later."
   OpenAIError: "I'm having some trouble talking to SupportBot AI's Model, OpenAI. Please try again later."
-  AIDisabled: "I am disabled, You have enable me in `supportbot-ai.yml`"```
+  AIDisabled: "I am disabled, You have enable me in `supportbot-ai.yml`"
+```
